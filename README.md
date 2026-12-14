@@ -7,6 +7,14 @@
 
 Predict the price of a house from its features (such as area, number of bedrooms and bathrooms) by building and comparing machine learning regression models.
 
+
+## Key Insights
+
+- Random Forest outperformed Linear Regression: RMSE of about 65 lakh vs 83 lakh, and R2 of 0.787 vs 0.655.
+- House prices depend on location and area in a non-linear way, which tree-based models capture better than linear regression.
+- Cleaning the target was essential: prices were stored as text ("42 Lac", "1.40 Cr") and had to be converted to numbers.
+- The price-per-square-foot column was excluded to avoid data leakage.
+
 ## Dataset
 
 - **Name:** House Price Dataset
@@ -35,6 +43,14 @@ Predict the price of a house from its features (such as area, number of bedrooms
 **Conclusion:** Random Forest performed better, with a lower RMSE (65.05 vs 82.83 lakh) and a higher R2 score (0.787 vs 0.655). Prices depend on location and area in a non-linear way, which tree-based models capture better than linear regression.
 
 Full metrics are in `outputs/metrics.md`.
+
+
+## Screenshots
+
+- feature selection (correlation)
+- train/test split
+- train and evaluate both model
+- heatmap
 
 ## How to Run
 
